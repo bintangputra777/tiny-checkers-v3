@@ -4,7 +4,7 @@ D=((7,0),(9,1),(-9,2),(-7,3))
 JM=[0xfcfcfcfcfcfc,0x3f3f3f3f3f3f,0xfcfcfcfcfcfc0000,0x3f3f3f3f3f3f0000]
 SM=[0xfefefefefefefe,0x7f7f7f7f7f7f7f,0xfefefefefefefe00,0x7f7f7f7f7f7f7f00]
 PM=[0]*64;KMg=[0]*64
-for q in range(64):r=q>>3;c=min(q&7,7-q&7);PM[q]=100+r*r+c;KMg[q]=263+2*c
+for q in range(64):r=q>>3;c=min(q&7,7-q&7);PM[q]=100+r*r+2*c;KMg[q]=263+2*c
 TVM=[PM,KMg,PM[::-1],KMg]
 B=[0]*4;SD=1;NC=MG=OCC=ND=BD=NT=0;US=[];TT={};HH=[0]*4096;KL=[0]*99
 def dfs(st,sq,kg,tk,oc,ee,caps):
